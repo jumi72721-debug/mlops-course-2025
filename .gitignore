@@ -1,0 +1,42 @@
+
+
+# MLOps specific
+
+data/raw/*
+
+!data/raw/.gitkeep
+
+*.pkl
+
+*.joblib
+
+.env
+
+config.ini
+
+
+# AWS credentials
+
+.aws/
+
+
+
+# MLOps specific
+
+data/raw/*
+
+!data/raw/.gitkeep
+
+*.pkl
+
+*.joblib
+
+.env
+
+config.ini
+
+
+# AWS credentials
+
+.aws/
+
